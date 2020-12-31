@@ -32,4 +32,4 @@
 
 ## Coding Style
 
-[안드로이드 코딩 스타일 가이드]()
+[안드로이드 코딩 스타일 가이드](https://github.com/nneaning/meaning_Android/wiki/Andromeaning-Coding-Style)
