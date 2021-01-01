@@ -33,3 +33,7 @@
 ## Coding Style
 
 [안드로이드 코딩 스타일 가이드](https://github.com/nneaning/meaning_Android/wiki/Andromeaning-Coding-Style)
+
+## Andromeaning Code Review Guideline
+
+[Andromeaning Code Review Guideline](https://github.com/nneaning/meaning_Android/wiki/Code-Review-Guideline)
